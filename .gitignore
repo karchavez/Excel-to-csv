@@ -1,0 +1,1 @@
+# Ignore generated CSV and binary Excel source files\n*.csv\n*.xls\n*.xlsx\n__pycache__/\n
